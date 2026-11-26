@@ -23,3 +23,8 @@ Record of work for the Ads by Shoaib case study and client reports. Format: date
 ## 2026-11-26 — Correction: GBP description
 - Shoaib: hotel category GBP mein description ka option nahi hota, Google khud likhta hai. "No GBP description" gap hata diya (KB local-seo-audit-2026-11-26 aur is log mein).
 - Iski jagah: GBP Lodging amenities/attributes poore karein (sirf sach), website par saaf "About" text, posts/photos, Hotel Center.
+
+## 2026-11-26 — OTA research (kaun si OTA listings se Multan hotels rank kar rahe hain)
+- Kya kiya: Multan, Karachi, London (+ pehle Lahore, Dubai) se Google search; Google Hotels price sources (Elegant, Silver Sand, Luxury Express, Grand Hotel); brand searches. Cost $0.038, balance $0.829. Read-only.
+- Result: docs/ota-research-2026-11-26.md. Top OTAs: Booking.com, Agoda, Expedia, Tripadvisor + Google Hotel Center official link.
+- Client ke liye matlab: Elegant Booking.com par nahi hai aur Agoda par rate zyada hai; Silver Sand Expedia par nahi; Luxury Express ka BookNow Engine official link Shiza Inn ke kaam aa sakta hai.
