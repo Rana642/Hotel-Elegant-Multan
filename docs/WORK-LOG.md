@@ -13,3 +13,9 @@ Record of work for the Ads by Shoaib case study and client reports. Format: date
 - Gap: review count (691 vs 1,593–1,758 for the hotels around it) and photos (227 vs 700–1,000). Rating 4.6 is already the best in its top 3.
 - Pending: Shoaib's go-ahead on review engine, photos, Lodging attributes; monthly re-run.
 - Client meaning: Elegant is already top 3 near Gulgasht and city-wide; more reviews keep it there.
+
+## 2026-11-26 — Complete DataForSEO audit + competitor research
+- Kya kiya: Maps grid (Gulgasht, Cantt, Ghanta Ghar, Bosan Rd, Tariq Rd, city-wide), Lahore aur Dubai se search, keyword volumes, website on-page + PageSpeed, organic keywords. Cost ~$0.12, balance $0.867. Read-only.
+- Result: docs/seo-audit-2026-11-26.md (priority action plan).
+- Pending: Shoaib ka go-ahead har live change aur ad spend ke liye. Backlinks API paid subscription maangti hai, use nahi ki.
+- Client ke liye matlab: shehar ke andar Maps distance pe chalta hai; shehar/mulk ke bahar Google Hotels box (live rates) + OTAs + ads se rank milta hai.
