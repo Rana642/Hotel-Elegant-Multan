@@ -4,7 +4,7 @@ Record of work for the Ads by Shoaib case study and client reports. Format: date
 
 ## 2026-11-26 — Local SEO ranking check (read-only)
 - Done: GBP, GSC, GA4 check. 4.6★ / 691 reviews. Maps impressions up (Nov ~296/day vs Sep ~205); calls and directions down vs Aug. Website ranks only for brand queries; ranking comes from the GBP listing. Full audit: KB marketing_doc `local-seo-audit-2026-11-26`.
-- Gaps: no GBP description; 12 newest reviews unreplied (since 13 Nov); one wrong reply on a 1-star review; posts only wedding-themed with no CTA; last photo 9 Oct; address variants (Justice Colony / Sheikh Abdul Hameed Rd) on other platforms; Lodging API off; no UTM on the GBP website link.
+- Gaps: (correction 2026-11-26: "no GBP description" removed, hotel GBPs have no owner-editable description, Google writes it); 12 newest reviews unreplied (since 13 Nov); one wrong reply on a 1-star review; posts only wedding-themed with no CTA; last photo 9 Oct; address variants (Justice Colony / Sheikh Abdul Hameed Rd) on other platforms; Lodging API off; no UTM on the GBP website link.
 - Pending: live Maps rank by position (needs Chrome or a rank-grid tool); Shoaib's go-ahead on the fix list.
 - Client meaning: we know where Google Maps bookings come from and what to fix to move into the top 3.
 
@@ -19,3 +19,7 @@ Record of work for the Ads by Shoaib case study and client reports. Format: date
 - Result: docs/seo-audit-2026-11-26.md (priority action plan).
 - Pending: Shoaib ka go-ahead har live change aur ad spend ke liye. Backlinks API paid subscription maangti hai, use nahi ki.
 - Client ke liye matlab: shehar ke andar Maps distance pe chalta hai; shehar/mulk ke bahar Google Hotels box (live rates) + OTAs + ads se rank milta hai.
+
+## 2026-11-26 — Correction: GBP description
+- Shoaib: hotel category GBP mein description ka option nahi hota, Google khud likhta hai. "No GBP description" gap hata diya (KB local-seo-audit-2026-11-26 aur is log mein).
+- Iski jagah: GBP Lodging amenities/attributes poore karein (sirf sach), website par saaf "About" text, posts/photos, Hotel Center.
