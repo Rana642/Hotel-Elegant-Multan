@@ -9,11 +9,13 @@
 import { createClient } from '@supabase/supabase-js';
 
 const RATES = {
-  'executive-king': 8000,
+  // 2026-12-03 (Shoaib): price after 20% = King 6,500, Junior 9,000,
+  // Presidential 11,000, Family 12,000 -> standard = offer / 0.8. Triple unchanged.
+  'executive-king': 8125,
   'triple-sharing': 9500,
-  'junior-suite': 11000,
-  'family-suite': 14000,
-  'presidential-suite': 16000,
+  'junior-suite': 11250,
+  'family-suite': 15000,
+  'presidential-suite': 13750,
 };
 const OFFER_DISCOUNT = 0.2;
 
