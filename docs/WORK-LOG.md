@@ -15,3 +15,7 @@
 - **Ads (Shoaib ne manzoor kiya):** Non-brand ki 2 RSAs se "Rooms From Rs 6,000 + Tax" (retired) aur "Pay at Hotel on Arrival" hataye; "631 Reviews" -> "Rated 4.6 on Google"; "Free Cancellation" add. Maps ad headlines Shiza se alag kiye.
 - **Pattern:** Brand campaign PAUSE. Non-brand mein "hotel elegant multan", "elegant suites multan" add. ON: Non-brand (1,700) + Near Me (Maps) (700).
 - **Pending:** website /reservations abhi purane rates dikha rahi hai (6,400 / 8,000), KB 2026-12-03 rates (6,500) se match nahi.
+
+## 2026-12-21 (Google Ads: guest types coverage, Shoaib ne manzoor kiya)
+- Non-brand: UAE + Saudi + UK add (Pakistan pehle se). Naya group 'Brand - Hotel Elegant' (4 keywords + RSA); brand keywords hotel-in-multan se yahan move. Planning ads mein 'Book Before You Travel' aur 'Deals paid in advance with free cancellation and 100% refund'. Maps ad mein 'Room Ready Tonight'.
+- **Note:** "hotel room tonight" / "hotel for tonight" keywords Google ne Clickbait policy par reject kiye; add nahi hue.
