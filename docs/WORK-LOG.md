@@ -10,3 +10,8 @@
 - **Kya kiya (Shoaib ne card par 700 PKR/din manzoor kiya):** "Elegant | Search | Near Me (Maps) | Dec-26" (id 24651922278) banayi. Budget 700 PKR/din, Maximize clicks, sirf Google Search, location Multan (presence), English + Urdu. Ad group "Hotel Near Me": 9 keywords (Shiza ki Maps campaign jaise + "hotel in gulgasht"), 14 negatives. Ek RSA, final URL /lp/book. Status ENABLED; balance aane tak suspended rahegi.
 - **Ad copy:** price, "pay at hotel", 25% offer aur review count jaan boojh kar nahi daale (Elegant rules: deals full advance; price/offer live check ke baad).
 - **Pending:** Non-brand ads mein "Pay at Hotel on Arrival", "Book 7+ Days, Save 25%", "Rooms From Rs 6,000 + Tax" aur "631 Reviews" Elegant rules ke khilaf ho sakte hain; review karna hai. Campaign goal (Directions + Maps calls) UI se set karna hai.
+
+## 2026-12-21 (Google Ads: ad lines + 2-campaign pattern)
+- **Ads (Shoaib ne manzoor kiya):** Non-brand ki 2 RSAs se "Rooms From Rs 6,000 + Tax" (retired) aur "Pay at Hotel on Arrival" hataye; "631 Reviews" -> "Rated 4.6 on Google"; "Free Cancellation" add. Maps ad headlines Shiza se alag kiye.
+- **Pattern:** Brand campaign PAUSE. Non-brand mein "hotel elegant multan", "elegant suites multan" add. ON: Non-brand (1,700) + Near Me (Maps) (700).
+- **Pending:** website /reservations abhi purane rates dikha rahi hai (6,400 / 8,000), KB 2026-12-03 rates (6,500) se match nahi.
