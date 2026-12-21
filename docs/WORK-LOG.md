@@ -19,3 +19,9 @@
 ## 2026-12-21 (Google Ads: guest types coverage, Shoaib ne manzoor kiya)
 - Non-brand: UAE + Saudi + UK add (Pakistan pehle se). Naya group 'Brand - Hotel Elegant' (4 keywords + RSA); brand keywords hotel-in-multan se yahan move. Planning ads mein 'Book Before You Travel' aur 'Deals paid in advance with free cancellation and 100% refund'. Maps ad mein 'Room Ready Tonight'.
 - **Note:** "hotel room tonight" / "hotel for tonight" keywords Google ne Clickbait policy par reject kiye; add nahi hue.
+
+## 2026-12-21 (Google Ads: campaign-level conversion goals, API se)
+- ABS fix (partialFailure hataya, Portfolio PR #1) Hostinger par deploy hua, phir goals API se lagaye.
+- Maps campaign 24651922278: Get directions ON, Calls ON; Purchase, Begin checkout, Lead form, Website contact off. Non-brand 24327909001: Begin checkout off.
+- **Note:** "Contact (Google hosted)" goal Google ne Search campaign mein biddable nahi hone diya, is liye Maps campaign directions + calls par bid karti hai.
+- **Client ke liye matlab:** Maps campaign ab sirf Maps directions aur calls ke liye optimise hoti hai, Search campaign website booking, WhatsApp aur calls ke liye.
