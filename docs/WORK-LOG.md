@@ -2,6 +2,13 @@
 
 Har kaam ke baad entry: date, kya kiya, pending, client ke liye matlab. KB copy: marketing_doc `work-log`.
 
+## 2026-12-22 — WhatsApp bot ka rate check tez kiya
+
+- `lib/botQuote.ts`: bot ke liye rooms, rates aur khali rooms ab ek saath check hote hain, pehle har room ek ke baad ek hota tha. Rates, deals aur nateeja wahi hai.
+- Check: purane aur naye code ka nateeja barabar (farzi data, 5 rooms, 2 aur 3 adults), waqt 4 se 6 guna kam.
+- **Client ke liye matlab:** WhatsApp par rate poochne wale guest ko jawab jaldi milta hai.
+- **Pending:** merge (website live deploy hoti hai), phir asal waqt naapna.
+
 ## 2026-12-21 — Booking completions check (GA4, last 30 days)
 
 **Sawal:** GA4 mein ~1,020 `booking_start` lekin "0 completed bookings". Tracking kharab hai ya guest chhor rahe hain?
