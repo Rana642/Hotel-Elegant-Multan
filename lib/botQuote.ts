@@ -117,19 +117,25 @@ export async function quoteStay(input: StayQuoteInput): Promise<StayQuoteResult>
   const nights = calcNights(input.checkIn, input.checkOut);
 
   const supabase = createServiceClient();
-  const { data: rooms, error } = await supabase
-    .from('rooms')
-    .select('id, name, price_per_night, offer_price, max_adults, is_active')
-    .eq('is_active', true)
-    .order('price_per_night', { ascending: true });
+  // Everything that doesn't wait for something else is asked at the same time: a guest on WhatsApp is waiting.
+  const [{ data: rooms, error }, { combinedPercent: taxPercent }] = await Promise.all([
+    supabase
+      .from('rooms')
+      .select('id, name, price_per_night, offer_price, max_adults, is_active')
+      .eq('is_active', true)
+      .order('price_per_night', { ascending: true }),
+    getCombinedTaxPercent(),
+  ]);
   if (error || !rooms) return { ok: false, error: 'Could not load the rooms.' };
 
-  const taxPercent = await getCombinedTaxPercent().then((t) => t.combinedPercent);
-  const out: RoomQuote[] = [];
-  for (const room of rooms) {
+  const out = await Promise.all(rooms.map(async (room): Promise<RoomQuote> => {
     const base = Number(room.price_per_night) || 0;
     let pricePerNight = getRoomPricing(room).effective;
-    const matchedDeal = base > 0 ? await dealForRoomOnDate(room.id, input.checkIn, nights) : null;
+    const fits = adults <= room.max_adults;
+    const [matchedDeal, free] = await Promise.all([
+      base > 0 ? dealForRoomOnDate(room.id, input.checkIn, nights) : null,
+      fits ? checkRoomAvailability(room.id, input.checkIn, input.checkOut) : null,
+    ]);
     // Same rule as createBookingCore: a deal only applies when it beats the room's own offer price.
     const deal = matchedDeal && applyDeal(base, matchedDeal) < pricePerNight ? matchedDeal : null;
     if (deal) pricePerNight = applyDeal(base, deal);
@@ -138,17 +144,14 @@ export async function quoteStay(input: StayQuoteInput): Promise<StayQuoteResult>
 
     let available = true;
     let reason: string | undefined;
-    if (adults > room.max_adults) {
+    if (!free) {
       available = false;
       reason = `Sleeps up to ${room.max_adults} adults.`;
-    } else {
-      const a = await checkRoomAvailability(room.id, input.checkIn, input.checkOut);
-      if (!a.available) {
-        available = false;
-        reason = `Fully booked on ${a.soldOutDate}.`;
-      }
+    } else if (!free.available) {
+      available = false;
+      reason = `Fully booked on ${free.soldOutDate}.`;
     }
-    out.push({
+    return {
       roomId: room.id,
       name: room.name,
       maxAdults: room.max_adults,
@@ -160,7 +163,7 @@ export async function quoteStay(input: StayQuoteInput): Promise<StayQuoteResult>
       dealName: deal?.name ?? null,
       refundable: deal ? Boolean(deal.refundable) : true,
       requiresAdvance: Boolean(deal && deal.requiresAdvancePayment),
-    });
-  }
+    };
+  }));
   return { ok: true, nights, rooms: out };
 }
