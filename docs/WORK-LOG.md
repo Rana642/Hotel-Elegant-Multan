@@ -25,3 +25,10 @@
 - Maps campaign 24651922278: Get directions ON, Calls ON; Purchase, Begin checkout, Lead form, Website contact off. Non-brand 24327909001: Begin checkout off.
 - **Note:** "Contact (Google hosted)" goal Google ne Search campaign mein biddable nahi hone diya, is liye Maps campaign directions + calls par bid karti hai.
 - **Client ke liye matlab:** Maps campaign ab sirf Maps directions aur calls ke liye optimise hoti hai, Search campaign website booking, WhatsApp aur calls ke liye.
+
+
+## 2026-12-22 (Google Ads: Search campaign city targeting, Shoaib ne manzoor kiya)
+- Search campaign 24327909001: Pakistan, UAE, Saudi, UK hataye. 14 shehar lagaye: Multan; main Karachi, Lahore, Islamabad, Rawalpindi, Faisalabad; test Rahim Yar Khan, Bahawalpur, Khanewal, DG Khan, Vehari; global Dubai, Jeddah, Doha. Targeting PRESENCE_OR_INTEREST -> PRESENCE.
+- Wajah: city demand data (KB city-demand-2026-12-22, Meta data) + Google 30-din location report (Doha 4 clicks / 3 leads, Vehari clicks, Multan sab se zyada leads). Gujranwala, Sialkot, UK nikale.
+- **Pending:** 2 hafte baad shehar-wise result dekh kar test cities rakhein ya hatayein.
+- **Client ke liye matlab:** budget sirf un shehron par lagega jahan se log Multan ke hotel dhoondte hain.
