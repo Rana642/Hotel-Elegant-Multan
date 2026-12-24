@@ -1,7 +1,7 @@
 # Pricing, Deals & Payment — Hotel Elegant
 
 Source of truth for how room prices, promotions and payment terms work on
-the site. **Last updated: 2026-10-05.**
+the site. **Last updated: 2026-12-24.**
 
 ---
 
@@ -21,18 +21,18 @@ the site. **Last updated: 2026-10-05.**
 
 | Room | Standard (= Booking.com standard) | Offer (= Genius level 3, −20%) |
 |---|---|---|
-| King Room (`executive-king`) | 8,000 | 6,400 |
+| King Room (`executive-king`) | 8,125 | 6,500 |
 | Family Suite | 14,000 | 11,200 |
-| Standard Triple (`triple-sharing`) | 9,500 | 7,600 |
-| Presidential Suite | 16,000 | 12,800 |
-| Junior Suite | 11,000 | 8,800 |
+| Standard Triple (`triple-sharing`) | 10,500 | 8,400 |
+| Presidential Suite | 14,000 | 11,200 |
+| Junior Suite | 12,500 | 10,000 |
 
-Updated 2026-11-20 (new standard rates; offer = standard −20%). Prices are PKR per
+Updated 2026-12-24: the client confirmed King 8,125, Triple 10,500, Junior 12,500 and Presidential 14,000 through the rates form (KB `facts/rates-tax`); Family Suite stays 14,000 / 11,200 (Shoaib, 2026-12-24). Before that, 2026-12-03 (Shoaib set the offer = Best Available Rate to King 6,500, Junior 9,000, Presidential 11,000, Family 12,000; standard = offer ÷ 0.8; Triple unchanged). Previous: 2026-11-20. Prices are PKR per
 night, pre-tax. GST + City Tax (26%) is added at checkout.
 
 Rule: the website offer must never be dearer than Booking.com's Genius-3
 price. When the hotel changes Booking.com rates, update `rooms` the same day.
-Booking.com parity against these new rates is not yet checked.
+Booking.com parity against these rates is not yet checked. The hotel updates Booking.com itself (Shoaib, 2026-12-03).
 
 ## Promotions (`promotions` table, engine in `lib/deals.ts`)
 
