@@ -11,7 +11,7 @@ import { createClient } from '@supabase/supabase-js';
 const RATES = {
   // 2026-12-24: client confirmed through the rates form (KB facts/rates-tax).
   // King unchanged, Triple 10,500, Junior 12,500, Presidential 14,000.
-  // Family Suite not in the client's reply: kept at 15,000 (TO CONFIRM in KB).
+  // Family Suite not in the client's reply: 15,000 as set by Shoaib 2026-12-03 (KB value).
   'executive-king': 8125,
   'triple-sharing': 10500,
   'junior-suite': 12500,

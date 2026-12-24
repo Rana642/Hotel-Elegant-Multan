@@ -17,7 +17,7 @@
       { "slug": "executive-king", "name": "Executive King Room", "standard": 8125, "offer": 6500 },
       { "slug": "triple-sharing", "name": "Standard Triple Room", "standard": 10500, "offer": 8400 },
       { "slug": "junior-suite", "name": "Junior Suite", "standard": 12500, "offer": 10000 },
-      { "slug": "family-suite", "name": "Family Suite", "standard": 15000, "offer": 12000 },
+      { "slug": "family-suite", "name": "Family Suite", "standard": 15000, "offer": 12000, "status": "set by Shoaib 2026-12-03, client to confirm" },
       { "slug": "presidential-suite", "name": "Presidential Suite", "standard": 14000, "offer": 11200 }
     ]
   },

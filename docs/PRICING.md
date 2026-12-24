@@ -1,7 +1,7 @@
 # Pricing, Deals & Payment — Hotel Elegant
 
 Source of truth for how room prices, promotions and payment terms work on
-the site. **Last updated: 2026-10-05.**
+the site. **Last updated: 2026-12-24.**
 
 ---
 
@@ -22,7 +22,7 @@ the site. **Last updated: 2026-10-05.**
 | Room | Standard (= Booking.com standard) | Offer (= Genius level 3, −20%) |
 |---|---|---|
 | King Room (`executive-king`) | 8,125 | 6,500 |
-| Family Suite | 15,000 | 12,000 |
+| Family Suite | 15,000 (set by Shoaib 2026-12-03, client to confirm) | 12,000 |
 | Standard Triple (`triple-sharing`) | 10,500 | 8,400 |
 | Presidential Suite | 14,000 | 11,200 |
 | Junior Suite | 12,500 | 10,000 |
