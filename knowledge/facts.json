@@ -1,5 +1,5 @@
 {
-  "_source": "KB marketing_doc source-of-truth-2026-11-20 (Hotel Elegant) — checked against the live database on 2026-11-20; rates updated 2026-12-03 (Shoaib)",
+  "_source": "KB marketing_doc source-of-truth-2026-11-20 (Hotel Elegant) — checked against the live database on 2026-11-20; rates updated 2026-12-03 (Shoaib), client confirmed 2026-12-24 (KB facts/rates-tax; Family Suite still to confirm)",
   "_rule": "Bots and automations read this file. Change it only together with the KB source doc. Never hardcode these values elsewhere.",
   "nap": {
     "name": "Hotel Elegant Executive Suites Multan",
@@ -15,10 +15,10 @@
     "tax_note": "GST 16% + Multan city tax 10% (26% total) added at booking",
     "rooms": [
       { "slug": "executive-king", "name": "Executive King Room", "standard": 8125, "offer": 6500 },
-      { "slug": "triple-sharing", "name": "Standard Triple Room", "standard": 9500, "offer": 7600 },
-      { "slug": "junior-suite", "name": "Junior Suite", "standard": 11250, "offer": 9000 },
+      { "slug": "triple-sharing", "name": "Standard Triple Room", "standard": 10500, "offer": 8400 },
+      { "slug": "junior-suite", "name": "Junior Suite", "standard": 12500, "offer": 10000 },
       { "slug": "family-suite", "name": "Family Suite", "standard": 15000, "offer": 12000 },
-      { "slug": "presidential-suite", "name": "Presidential Suite", "standard": 13750, "offer": 11000 }
+      { "slug": "presidential-suite", "name": "Presidential Suite", "standard": 14000, "offer": 11200 }
     ]
   },
   "offers": [
